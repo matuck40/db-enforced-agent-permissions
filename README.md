@@ -16,7 +16,7 @@
 
 What changed on the way from the client system to this repository: each post is a Postgres login here, where the client system carries the role through Supabase Auth and organization memberships; the organization dimension is gone; eleven roles became five; the agent's grant is narrower (see below); and the review that preceded publication added a few things the client system does not have yet, such as guards against `NaN` in money and stock. Names, values and business terms were changed. The policies and the immutability rules were kept.
 
-I built and deployed a management system with an LLM attendant on WhatsApp for a client. Customers order in a chat; staff run the restaurant in the same system. It is installed on site; a staff pilot has not been scheduled yet.
+I built and deployed a management system with an LLM attendant on WhatsApp for a client. Customers order in a chat; staff run the restaurant in the same system. It is built and in operation at that one restaurant.
 
 This is a write-up of the one decision that mattered, the bug that proved it was the right decision, and what I would do differently.
 
